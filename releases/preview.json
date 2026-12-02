@@ -3,22 +3,22 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 145,
-    "versionName": "0.2.140",
-    "publishedAt": "2026-12-02T16:23:33Z",
+    "versionCode": 146,
+    "versionName": "0.2.141",
+    "publishedAt": "2026-12-02T16:42:46Z",
     "notes": [
-      "### Аудиокниги из нескольких ZIP",
-      "- В меню «Импорт аудио из ZIP» можно выбрать несколько архивов и расставить их стрелками перед импортом.",
-      "- Главы добавляются в одну аудиокнигу в выбранном порядке. У каждого защищённого ZIP отдельный запрос пароля.",
-      "- При отмене уже добавленные главы остаются в библиотеке. Повторный выбор того же ZIP не дублирует главы.",
+      "### Добавление ZIP в существующую аудиокнигу",
+      "- В окне порядка ZIP можно выбрать локальную аудиокнигу. Новые главы добавятся в конец в указанном порядке, а текущая глава и позиция сохранятся.",
+      "- Если повторно выбрать ZIP, уже добавленный в эту книгу, приложение пропустит его и продолжит импорт остальных частей.",
+      "- Действие доступно для одного или нескольких ZIP, включая архивы с паролем.",
       "Тестовая версия для Android."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.140",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.141",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.140/PluriBooks-0.2.140-debug.apk",
-      "sha256": "eba7b07b7519253cbb0696e7c9d6a10f713e08eff6536b46c1e8710a361e976c",
-      "sizeBytes": 26313631
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.141/PluriBooks-0.2.141-debug.apk",
+      "sha256": "e896c81b6fd9f56c9fc10e1012e974677659a1cd84b9f98591a91bcb9b7a681e",
+      "sizeBytes": 26334931
     }
   }
 }
