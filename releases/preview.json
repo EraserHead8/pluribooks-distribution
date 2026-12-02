@@ -3,21 +3,22 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 143,
-    "versionName": "0.2.138",
-    "publishedAt": "2026-12-02T14:36:40Z",
+    "versionCode": 144,
+    "versionName": "0.2.139",
+    "publishedAt": "2026-12-02T16:00:18Z",
     "notes": [
-      "### Загрузки",
-      "- Если Android приостанавливает активную загрузку, PluriBooks показывает ожидание сети. Книга продолжает скачиваться после подключения, используя уже сохранённые главы.",
-      "- Явная отмена сохраняет свой статус при остановке загрузки системой.",
+      "### Аудиокниги из нескольких ZIP",
+      "- После импорта одного аудиоархива можно добавить его главы в конец аудиокниги из библиотеки. Перед добавлением виден порядок глав и сохранённая позиция.",
+      "- Главы из разных архивов с одинаковыми именами остаются отдельными. Повторный выбор того же ZIP не дублирует уже добавленные главы.",
+      "- Кнопки предпросмотра и подтверждения располагаются выше системной панели.",
       "Тестовая версия для Android."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.138",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.139",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.138/PluriBooks-0.2.138-debug.apk",
-      "sha256": "5630797db1294f88472a73f4d836b8ffcddfe04e7be7aad1860e62257a7a2a05",
-      "sizeBytes": 26269147
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.139/PluriBooks-0.2.139-debug.apk",
+      "sha256": "e249e16d9e3e688ee5d7ed69ef1dce0e2ffc53acc8ff75ed22dc3405564d03ea",
+      "sizeBytes": 26654048
     }
   }
 }
