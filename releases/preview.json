@@ -3,18 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 154,
-    "versionName": "0.2.149",
-    "publishedAt": "2026-12-02T18:58:31Z",
+    "versionCode": 155,
+    "versionName": "0.2.150",
+    "publishedAt": "2026-12-02T19:11:25Z",
     "notes": [
-      "Кнопка «Повторить в этих источниках» запускает поиск только в каталогах со сбоями или неполной выдачей. Найденные книги и скачивание остаются доступны. Быстрые ответы появляются по мере получения. Обычная кнопка обновления запускает полный поиск."
+      "«Азбука веры» теперь ищет по введённому названию без дополнительного автоматического запроса латиницей. Это убирает два лишних обращения к каталогу при русском запросе. Проверены выдача «Анны Карениной» и «Преступления и наказания», скачивание M4B «Студента» из «Азбуки веры» и воспроизведение офлайн."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.149",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.150",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.149/PluriBooks-0.2.149-debug.apk",
-      "sha256": "41ccc03a671f3a2e9f463957e7281339c223f4e6f32699e142420b45e77d31d1",
-      "sizeBytes": 26355155
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.150/PluriBooks-0.2.150-debug.apk",
+      "sha256": "f8247dba7375ba55075ba877fd973e1cd2f6947636fc1fa3725db210f7104992",
+      "sizeBytes": 26371543
     }
   }
 }
