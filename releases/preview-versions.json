@@ -3,6 +3,18 @@
   "channel": "preview",
   "versions": [
     {
+      "versionCode": 149,
+      "versionName": "0.2.144",
+      "publishedAt": "2026-12-02T17:35:04Z",
+      "notes": [
+        "### Список глав аудиокниги",
+        "- «Главы» открываются сразу на текущей главе, включая вложенные главы M4B.",
+        "- Пока список открыт, его можно прокручивать вручную. Переход воспроизведения к следующей главе сохраняет положение списка.",
+        "Тестовая версия для Android."
+      ],
+      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.144"
+    },
+    {
       "versionCode": 148,
       "versionName": "0.2.143",
       "publishedAt": "2026-12-02T17:10:34Z",
@@ -115,18 +127,6 @@
         "Тестовая версия для Android."
       ],
       "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.135"
-    },
-    {
-      "versionCode": 139,
-      "versionName": "0.2.134",
-      "publishedAt": "2026-12-02T12:41:00Z",
-      "notes": [
-        "### Поиск и загрузки",
-        "- «Сон смешного человека» Фёдора Достоевского можно скачать из поиска. В одной карточке доступны три русские озвучки «Прочтём» — Константин Мартенс, Сергей Алаев и Виталий анКо.",
-        "- Каждая озвучка проверяется отдельно. Если одна запись временно недоступна, остальные продолжают отображаться.",
-        "Тестовая версия для Android."
-      ],
-      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.134"
     }
   ]
 }
