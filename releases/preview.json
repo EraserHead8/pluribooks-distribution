@@ -3,21 +3,22 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 139,
-    "versionName": "0.2.134",
-    "publishedAt": "2026-12-02T12:41:00Z",
+    "versionCode": 140,
+    "versionName": "0.2.135",
+    "publishedAt": "2026-12-02T13:00:22Z",
     "notes": [
-      "### Поиск и загрузки",
-      "- «Сон смешного человека» Фёдора Достоевского можно скачать из поиска. В одной карточке доступны три русские озвучки «Прочтём» — Константин Мартенс, Сергей Алаев и Виталий анКо.",
-      "- Каждая озвучка проверяется отдельно. Если одна запись временно недоступна, остальные продолжают отображаться.",
+      "### Чтение и загрузки",
+      "- «Братья Карамазовы» Достоевского доступны в поиске в двух томах EPUB из медиатеки «Предание».",
+      "- У каждого тома своё название в загрузках и библиотеке и своя позиция чтения.",
+      "- Если второй том уже скачан, повторный поиск может уточнить его название с сохранением файла и позиции.",
       "Тестовая версия для Android."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.134",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.135",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.134/PluriBooks-0.2.134-debug.apk",
-      "sha256": "c2e3a49477723d77992cf7e464e503d96c5f6c76ba576e279f86f6426c8f5e35",
-      "sizeBytes": 26464060
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.135/PluriBooks-0.2.135-debug.apk",
+      "sha256": "9afa2d7f83223a776c4451817de73680ce9a0d4b13a37e7a57ad826df171d16f",
+      "sizeBytes": 26269879
     }
   }
 }
