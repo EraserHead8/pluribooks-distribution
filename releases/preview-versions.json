@@ -3,6 +3,15 @@
   "channel": "preview",
   "versions": [
     {
+      "versionCode": 153,
+      "versionName": "0.2.148",
+      "publishedAt": "2026-12-02T18:43:44Z",
+      "notes": [
+        "«Анна Каренина» в исполнении Евгения Терновского из «Предания» теперь скачивается по 301 отдельной главе. У «Преступления и наказания» видны названия записей, чтобы различать аудиокнигу, радиопостановку и отрывки. «Предание» проверяет найденные карточки параллельно. Когда книги найдены, сообщения о сбоях источников свёрнуты и плавно раскрываются по нажатию."
+      ],
+      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.148"
+    },
+    {
       "versionCode": 152,
       "versionName": "0.2.147",
       "publishedAt": "2026-12-02T18:20:13Z",
@@ -103,18 +112,6 @@
         "Тестовая версия для Android."
       ],
       "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.139"
-    },
-    {
-      "versionCode": 143,
-      "versionName": "0.2.138",
-      "publishedAt": "2026-12-02T14:36:40Z",
-      "notes": [
-        "### Загрузки",
-        "- Если Android приостанавливает активную загрузку, PluriBooks показывает ожидание сети. Книга продолжает скачиваться после подключения, используя уже сохранённые главы.",
-        "- Явная отмена сохраняет свой статус при остановке загрузки системой.",
-        "Тестовая версия для Android."
-      ],
-      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.138"
     }
   ]
 }

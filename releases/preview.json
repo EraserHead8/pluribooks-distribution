@@ -3,18 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 152,
-    "versionName": "0.2.147",
-    "publishedAt": "2026-12-02T18:20:13Z",
+    "versionCode": 153,
+    "versionName": "0.2.148",
+    "publishedAt": "2026-12-02T18:43:44Z",
     "notes": [
-      "Полная русская озвучка «Героя нашего времени» в исполнении Ильи Змеева теперь показана в карточке романа. Из «Предания» можно скачать все пять частей (6:22:41) прямо в библиотеку и слушать офлайн. Радиопостановки и другие произведения остаются в карточке сборника."
+      "«Анна Каренина» в исполнении Евгения Терновского из «Предания» теперь скачивается по 301 отдельной главе. У «Преступления и наказания» видны названия записей, чтобы различать аудиокнигу, радиопостановку и отрывки. «Предание» проверяет найденные карточки параллельно. Когда книги найдены, сообщения о сбоях источников свёрнуты и плавно раскрываются по нажатию."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.147",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.148",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.147/PluriBooks-0.2.147-debug.apk",
-      "sha256": "37fa91be5a1ca605cdb55ff1fe57f290e96f2ac809858d96e5d676d67b95ed2d",
-      "sizeBytes": 26354143
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.148/PluriBooks-0.2.148-debug.apk",
+      "sha256": "5dbd29130c6a3f4d9557b0c6fb7073c1dc9a80b5b485ebe4f25b5a39a5076102",
+      "sizeBytes": 26355127
     }
   }
 }
