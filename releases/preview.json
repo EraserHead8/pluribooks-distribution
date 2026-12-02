@@ -3,21 +3,20 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 142,
-    "versionName": "0.2.137",
-    "publishedAt": "2026-12-02T13:38:32Z",
+    "versionCode": 143,
+    "versionName": "0.2.138",
+    "publishedAt": "2026-12-02T14:36:40Z",
     "notes": [
-      "### Поиск и импорт",
-      "- Озвучки из Aknigi24 и «Книги в ухе» раскрываются прямо на экране поиска. Нажатие на запись открывает её страницу на сайте.",
-      "- Каждый каталог загружается отдельно. При ошибке можно повторить только этот запрос.",
-      "- Кнопка «Импорт из „Загрузок“» открывает системную папку, где можно выбрать скачанный ZIP, аудиокнигу или текстовую книгу.",
+      "### Загрузки",
+      "- Если Android приостанавливает активную загрузку, PluriBooks показывает ожидание сети. Книга продолжает скачиваться после подключения, используя уже сохранённые главы.",
+      "- Явная отмена сохраняет свой статус при остановке загрузки системой.",
       "Тестовая версия для Android."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.137",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.138",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.137/PluriBooks-0.2.137-debug.apk",
-      "sha256": "2734c025383bef5013f4cb8c2fb20b47d21a647621f96bb900bafcf48a343745",
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.138/PluriBooks-0.2.138-debug.apk",
+      "sha256": "5630797db1294f88472a73f4d836b8ffcddfe04e7be7aad1860e62257a7a2a05",
       "sizeBytes": 26269147
     }
   }
