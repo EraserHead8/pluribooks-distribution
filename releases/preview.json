@@ -3,21 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 149,
-    "versionName": "0.2.144",
-    "publishedAt": "2026-12-02T17:35:04Z",
+    "versionCode": 150,
+    "versionName": "0.2.145",
+    "publishedAt": "2026-12-02T17:49:23Z",
     "notes": [
-      "### Список глав аудиокниги",
-      "- «Главы» открываются сразу на текущей главе, включая вложенные главы M4B.",
-      "- Пока список открыт, его можно прокручивать вручную. Переход воспроизведения к следующей главе сохраняет положение списка.",
-      "Тестовая версия для Android."
+      "В меню «Главы» появилась кнопка «К текущей главе». После ручной прокрутки она возвращает список к главе, которая сейчас открыта. Позиция прослушивания сохраняется, диалог остаётся открытым. Кнопка работает для книг из нескольких ZIP и вложенных глав M4B."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.144",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.145",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.144/PluriBooks-0.2.144-debug.apk",
-      "sha256": "324845eb76785d0a0dcbad2f3aaaf5092974a6b36bf34130c03a0bc61a59fae5",
-      "sizeBytes": 26839368
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.145/PluriBooks-0.2.145-debug.apk",
+      "sha256": "23c0bead252880d1f383a713a357a0fd4cae4daf043d8001c9bba02584d781a5",
+      "sizeBytes": 26353707
     }
   }
 }
