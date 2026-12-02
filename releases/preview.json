@@ -3,20 +3,20 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 137,
-    "versionName": "0.2.132",
-    "publishedAt": "2026-12-02T11:53:12Z",
+    "versionCode": 138,
+    "versionName": "0.2.133",
+    "publishedAt": "2026-12-02T12:10:57Z",
     "notes": [
-      "### «Бесы» и «Борис Годунов»",
-      "- В поиске доступны записи Пушкина из «Предания» с каноническими ссылками `/Pushkin/`, включая радиопостановку «Борис Годунов» 1950 года, 25 частей, 2:17:09.",
-      "- Проверены поиск и ссылки на загрузку «Бесов» Достоевского в исполнении Александра Андриенко из «Предания». Это отдельный вариант романа с приложением, 123 части, 29:28:38.",
-      "- Обе записи находятся по названию и по названию с фамилией автора."
+      "### Поиск аудиокниг",
+      "- «Идиот» Фёдора Достоевского в исполнении Александра Андриенко. Полная русская запись «Предания» доступна для скачивания внутри PluriBooks по 50 главам. Длительность 26 ч 54 мин.",
+      "- В поиске теперь отображается имя чтеца, когда источник пишет «читает» со строчной буквы. Радиопостановка и отрывки показаны отдельными вариантами.",
+      "Тестовая версия для Android. APK устанавливается поверх прежней сборки с той же подписью."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.132",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.133",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.132/PluriBooks-0.2.132-debug.apk",
-      "sha256": "01708e69a8f2f1f9a7d376e40a354cf94097f368954f1325e75154cf3a8868f8",
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.133/PluriBooks-0.2.133-debug.apk",
+      "sha256": "c96e873e949b6b30c9455bdd95c0f60301c9293b0f72c5c80b3e6ee9cb425193",
       "sizeBytes": 26253495
     }
   }
