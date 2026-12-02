@@ -3,21 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 138,
-    "versionName": "0.2.133",
-    "publishedAt": "2026-12-02T12:10:57Z",
+    "versionCode": 139,
+    "versionName": "0.2.134",
+    "publishedAt": "2026-12-02T12:41:00Z",
     "notes": [
-      "### Поиск аудиокниг",
-      "- «Идиот» Фёдора Достоевского в исполнении Александра Андриенко. Полная русская запись «Предания» доступна для скачивания внутри PluriBooks по 50 главам. Длительность 26 ч 54 мин.",
-      "- В поиске теперь отображается имя чтеца, когда источник пишет «читает» со строчной буквы. Радиопостановка и отрывки показаны отдельными вариантами.",
-      "Тестовая версия для Android. APK устанавливается поверх прежней сборки с той же подписью."
+      "### Поиск и загрузки",
+      "- «Сон смешного человека» Фёдора Достоевского можно скачать из поиска. В одной карточке доступны три русские озвучки «Прочтём» — Константин Мартенс, Сергей Алаев и Виталий анКо.",
+      "- Каждая озвучка проверяется отдельно. Если одна запись временно недоступна, остальные продолжают отображаться.",
+      "Тестовая версия для Android."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.133",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.134",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.133/PluriBooks-0.2.133-debug.apk",
-      "sha256": "c96e873e949b6b30c9455bdd95c0f60301c9293b0f72c5c80b3e6ee9cb425193",
-      "sizeBytes": 26253495
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.134/PluriBooks-0.2.134-debug.apk",
+      "sha256": "c2e3a49477723d77992cf7e464e503d96c5f6c76ba576e279f86f6426c8f5e35",
+      "sizeBytes": 26464060
     }
   }
 }
