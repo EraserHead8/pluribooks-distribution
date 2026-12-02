@@ -3,18 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 151,
-    "versionName": "0.2.146",
-    "publishedAt": "2026-12-02T18:03:52Z",
+    "versionCode": 152,
+    "versionName": "0.2.147",
+    "publishedAt": "2026-12-02T18:20:13Z",
     "notes": [
-      "В меню «Главы» для книги из нескольких ZIP появилась кнопка «Части». Выбор архива прокручивает список к первой главе этой части. У каждой части есть номер, чтобы различать архивы с одинаковыми именами. Позиция прослушивания сохраняется."
+      "Полная русская озвучка «Героя нашего времени» в исполнении Ильи Змеева теперь показана в карточке романа. Из «Предания» можно скачать все пять частей (6:22:41) прямо в библиотеку и слушать офлайн. Радиопостановки и другие произведения остаются в карточке сборника."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.146",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.147",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.146/PluriBooks-0.2.146-debug.apk",
-      "sha256": "6a75e9c9f381b6dd4712e459640d1c5638f03ea472ae494a53e7ae7bdeca445f",
-      "sizeBytes": 26354147
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.147/PluriBooks-0.2.147-debug.apk",
+      "sha256": "37fa91be5a1ca605cdb55ff1fe57f290e96f2ac809858d96e5d676d67b95ed2d",
+      "sizeBytes": 26354143
     }
   }
 }
