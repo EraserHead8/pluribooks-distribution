@@ -3,18 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 153,
-    "versionName": "0.2.148",
-    "publishedAt": "2026-12-02T18:43:44Z",
+    "versionCode": 154,
+    "versionName": "0.2.149",
+    "publishedAt": "2026-12-02T18:58:31Z",
     "notes": [
-      "«Анна Каренина» в исполнении Евгения Терновского из «Предания» теперь скачивается по 301 отдельной главе. У «Преступления и наказания» видны названия записей, чтобы различать аудиокнигу, радиопостановку и отрывки. «Предание» проверяет найденные карточки параллельно. Когда книги найдены, сообщения о сбоях источников свёрнуты и плавно раскрываются по нажатию."
+      "Кнопка «Повторить в этих источниках» запускает поиск только в каталогах со сбоями или неполной выдачей. Найденные книги и скачивание остаются доступны. Быстрые ответы появляются по мере получения. Обычная кнопка обновления запускает полный поиск."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.148",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.149",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.148/PluriBooks-0.2.148-debug.apk",
-      "sha256": "5dbd29130c6a3f4d9557b0c6fb7073c1dc9a80b5b485ebe4f25b5a39a5076102",
-      "sizeBytes": 26355127
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.149/PluriBooks-0.2.149-debug.apk",
+      "sha256": "41ccc03a671f3a2e9f463957e7281339c223f4e6f32699e142420b45e77d31d1",
+      "sizeBytes": 26355155
     }
   }
 }
