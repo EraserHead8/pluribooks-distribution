@@ -3,22 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 146,
-    "versionName": "0.2.141",
-    "publishedAt": "2026-12-02T16:42:46Z",
+    "versionCode": 147,
+    "versionName": "0.2.142",
+    "publishedAt": "2026-12-02T16:56:16Z",
     "notes": [
-      "### Добавление ZIP в существующую аудиокнигу",
-      "- В окне порядка ZIP можно выбрать локальную аудиокнигу. Новые главы добавятся в конец в указанном порядке, а текущая глава и позиция сохранятся.",
-      "- Если повторно выбрать ZIP, уже добавленный в эту книгу, приложение пропустит его и продолжит импорт остальных частей.",
-      "- Действие доступно для одного или нескольких ZIP, включая архивы с паролем.",
+      "### Добавление ZIP из карточки аудиокниги",
+      "- В меню «Управление» локальной аудиокниги появилось действие «Добавить главы из ZIP». Оно доступно в списке и сетке.",
+      "- В окне порядка архивов выбранная книга уже подставлена. Можно проверить порядок глав и подтвердить добавление.",
       "Тестовая версия для Android."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.141",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.142",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.141/PluriBooks-0.2.141-debug.apk",
-      "sha256": "e896c81b6fd9f56c9fc10e1012e974677659a1cd84b9f98591a91bcb9b7a681e",
-      "sizeBytes": 26334931
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.142/PluriBooks-0.2.142-debug.apk",
+      "sha256": "4531c50b2cec129914a43041fccdba57452199e834f1f64069ff152397d70c6b",
+      "sizeBytes": 26335415
     }
   }
 }
