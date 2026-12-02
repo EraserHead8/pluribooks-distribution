@@ -3,18 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 155,
-    "versionName": "0.2.150",
-    "publishedAt": "2026-12-02T19:11:25Z",
+    "versionCode": 156,
+    "versionName": "0.2.151",
+    "publishedAt": "2026-12-02T19:24:30Z",
     "notes": [
-      "«Азбука веры» теперь ищет по введённому названию без дополнительного автоматического запроса латиницей. Это убирает два лишних обращения к каталогу при русском запросе. Проверены выдача «Анны Карениной» и «Преступления и наказания», скачивание M4B «Студента» из «Азбуки веры» и воспроизведение офлайн."
+      "При техобслуживании Project Gutenberg приложение показывает временную недоступность и ждёт срока из ответа каталога. Пауза сохраняется после перезапуска. Если подробности отдельной книги не загрузились, готовые карточки и найденные EPUB остаются доступны. Поиск в остальных каталогах продолжается."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.150",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.151",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.150/PluriBooks-0.2.150-debug.apk",
-      "sha256": "f8247dba7375ba55075ba877fd973e1cd2f6947636fc1fa3725db210f7104992",
-      "sizeBytes": 26371543
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.151/PluriBooks-0.2.151-debug.apk",
+      "sha256": "477fd4860e978d69bfcc1d1224966f3d04a0fe92cdc12c579314517559a03569",
+      "sizeBytes": 26372111
     }
   }
 }
