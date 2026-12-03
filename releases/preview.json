@@ -3,18 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 161,
-    "versionName": "0.2.156",
-    "publishedAt": "2026-12-03T12:33:59Z",
+    "versionCode": 162,
+    "versionName": "0.2.157",
+    "publishedAt": "2026-12-03T12:50:13Z",
     "notes": [
-      "Из поиска доступны полные записи «Белых ночей» (Василий Дахненко, 6 частей), «Дубровского» (Игорь Прудовский, 19 глав) и «Мёртвых душ» (Борис Токарев, 34 файла). Главы скачиваются напрямую с «Радио ВЕРА», порядок проверяется перед загрузкой."
+      "Озвучки «Мёртвых душ» из «Предания» и «Радио ВЕРА» собраны в одной карточке с выбором чтеца. У каждой записи виден состав: первый том, второй том или первый том и сохранившийся текст второго. Запись Михаила Ульянова помечена как начитка с пропусками, а издание без подписи источника доступно через «Чтец не указан»."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.156",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.157",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.156/PluriBooks-0.2.156-debug.apk",
-      "sha256": "43c407a574e477fc53d6530389e54efe3e975fb4fa2065fe51f639d94ab17667",
-      "sizeBytes": 26392659
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.157/PluriBooks-0.2.157-debug.apk",
+      "sha256": "2ca9bb68555eb7895896a60012836f8c6869749176dcb0cd110f912d830dc28c",
+      "sizeBytes": 26394575
     }
   }
 }
