@@ -3,17 +3,17 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 158,
-    "versionName": "0.2.153",
-    "publishedAt": "2026-12-03T11:28:21Z",
+    "versionCode": 159,
+    "versionName": "0.2.154",
+    "publishedAt": "2026-12-03T11:53:55Z",
     "notes": [
-      "В карточке книги с несколькими озвучками можно выбрать чтеца. Записи без подписи доступны через пункт «Чтец не указан», а «Все чтецы» возвращает варианты выбранного языка. Текстовые издания остаются в карточке."
+      "Четыре подтверждённые озвучки «Сна смешного человека» из «Прочтём» и «Рексквера» теперь собраны в одной карточке. Выбрать чтеца можно через «Все чтецы». В каждом варианте виден его источник и статус загрузки."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.153",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.154",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.153/PluriBooks-0.2.153-debug.apk",
-      "sha256": "d93c4116af878de3b44aece4ec51ae9c7d3d09fc42f887aaa28c409b8c497e0f",
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.154/PluriBooks-0.2.154-debug.apk",
+      "sha256": "baac7aab03d50219e155c5ca0b5e7834183487aa27195a893852d295721268da",
       "sizeBytes": 26392659
     }
   }
