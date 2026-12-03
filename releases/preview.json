@@ -3,17 +3,17 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 160,
-    "versionName": "0.2.155",
-    "publishedAt": "2026-12-03T12:15:20Z",
+    "versionCode": 161,
+    "versionName": "0.2.156",
+    "publishedAt": "2026-12-03T12:33:59Z",
     "notes": [
-      "У «Идиота» появилась вторая полная русская запись из «Радио ВЕРА» — 50 глав с прямым скачиванием из поиска. Она показывается в карточке романа рядом с начиткой Александра Андриенко из «Предания». Радио не указывает чтеца этой записи."
+      "Из поиска доступны полные записи «Белых ночей» (Василий Дахненко, 6 частей), «Дубровского» (Игорь Прудовский, 19 глав) и «Мёртвых душ» (Борис Токарев, 34 файла). Главы скачиваются напрямую с «Радио ВЕРА», порядок проверяется перед загрузкой."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.155",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.156",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.155/PluriBooks-0.2.155-debug.apk",
-      "sha256": "15fd3518fbbb2528d6c70bca4d5c66afcd04c70f9728f1ee92a6037ba8cdf752",
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.156/PluriBooks-0.2.156-debug.apk",
+      "sha256": "43c407a574e477fc53d6530389e54efe3e975fb4fa2065fe51f639d94ab17667",
       "sizeBytes": 26392659
     }
   }
