@@ -3,6 +3,15 @@
   "channel": "preview",
   "versions": [
     {
+      "versionCode": 158,
+      "versionName": "0.2.153",
+      "publishedAt": "2026-12-03T11:28:21Z",
+      "notes": [
+        "В карточке книги с несколькими озвучками можно выбрать чтеца. Записи без подписи доступны через пункт «Чтец не указан», а «Все чтецы» возвращает варианты выбранного языка. Текстовые издания остаются в карточке."
+      ],
+      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.153"
+    },
+    {
       "versionCode": 157,
       "versionName": "0.2.152",
       "publishedAt": "2026-12-03T11:10:54Z",
@@ -85,18 +94,6 @@
         "Тестовая версия для Android."
       ],
       "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.144"
-    },
-    {
-      "versionCode": 148,
-      "versionName": "0.2.143",
-      "publishedAt": "2026-12-02T17:10:34Z",
-      "notes": [
-        "### Список глав аудиокниги",
-        "- Главы из нескольких ZIP разделены по частям. Заголовок показывает имя архива, если оно доступно, и номер части.",
-        "- Одинаково названные главы из разных архивов можно различить по заголовку части и сквозному номеру главы.",
-        "Тестовая версия для Android."
-      ],
-      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.143"
     }
   ]
 }
