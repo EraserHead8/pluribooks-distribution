@@ -3,6 +3,15 @@
   "channel": "preview",
   "versions": [
     {
+      "versionCode": 157,
+      "versionName": "0.2.152",
+      "publishedAt": "2026-12-03T11:10:54Z",
+      "notes": [
+        "При поиске аудиокниг полные начитки «Преступления и наказания» и «Идиота» из «Предания» показываются выше постановок, звуковых дорожек и отрывков. Тип записи виден рядом с названием источника. Другие варианты по-прежнему можно выбрать и скачать."
+      ],
+      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.152"
+    },
+    {
       "versionCode": 156,
       "versionName": "0.2.151",
       "publishedAt": "2026-12-02T19:24:30Z",
@@ -88,18 +97,6 @@
         "Тестовая версия для Android."
       ],
       "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.143"
-    },
-    {
-      "versionCode": 147,
-      "versionName": "0.2.142",
-      "publishedAt": "2026-12-02T16:56:16Z",
-      "notes": [
-        "### Добавление ZIP из карточки аудиокниги",
-        "- В меню «Управление» локальной аудиокниги появилось действие «Добавить главы из ZIP». Оно доступно в списке и сетке.",
-        "- В окне порядка архивов выбранная книга уже подставлена. Можно проверить порядок глав и подтвердить добавление.",
-        "Тестовая версия для Android."
-      ],
-      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.142"
     }
   ]
 }

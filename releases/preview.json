@@ -3,18 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 156,
-    "versionName": "0.2.151",
-    "publishedAt": "2026-12-02T19:24:30Z",
+    "versionCode": 157,
+    "versionName": "0.2.152",
+    "publishedAt": "2026-12-03T11:10:54Z",
     "notes": [
-      "При техобслуживании Project Gutenberg приложение показывает временную недоступность и ждёт срока из ответа каталога. Пауза сохраняется после перезапуска. Если подробности отдельной книги не загрузились, готовые карточки и найденные EPUB остаются доступны. Поиск в остальных каталогах продолжается."
+      "При поиске аудиокниг полные начитки «Преступления и наказания» и «Идиота» из «Предания» показываются выше постановок, звуковых дорожек и отрывков. Тип записи виден рядом с названием источника. Другие варианты по-прежнему можно выбрать и скачать."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.151",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.152",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.151/PluriBooks-0.2.151-debug.apk",
-      "sha256": "477fd4860e978d69bfcc1d1224966f3d04a0fe92cdc12c579314517559a03569",
-      "sizeBytes": 26372111
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.152/PluriBooks-0.2.152-debug.apk",
+      "sha256": "9d08eb9c53acf968f70ed09689003df10c3f0bee9d34fe3f9a6644fc40f4209a",
+      "sizeBytes": 28631862
     }
   }
 }
