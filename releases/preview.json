@@ -3,17 +3,17 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 159,
-    "versionName": "0.2.154",
-    "publishedAt": "2026-12-03T11:53:55Z",
+    "versionCode": 160,
+    "versionName": "0.2.155",
+    "publishedAt": "2026-12-03T12:15:20Z",
     "notes": [
-      "Четыре подтверждённые озвучки «Сна смешного человека» из «Прочтём» и «Рексквера» теперь собраны в одной карточке. Выбрать чтеца можно через «Все чтецы». В каждом варианте виден его источник и статус загрузки."
+      "У «Идиота» появилась вторая полная русская запись из «Радио ВЕРА» — 50 глав с прямым скачиванием из поиска. Она показывается в карточке романа рядом с начиткой Александра Андриенко из «Предания». Радио не указывает чтеца этой записи."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.154",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.155",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.154/PluriBooks-0.2.154-debug.apk",
-      "sha256": "baac7aab03d50219e155c5ca0b5e7834183487aa27195a893852d295721268da",
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.155/PluriBooks-0.2.155-debug.apk",
+      "sha256": "15fd3518fbbb2528d6c70bca4d5c66afcd04c70f9728f1ee92a6037ba8cdf752",
       "sizeBytes": 26392659
     }
   }
