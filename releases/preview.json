@@ -3,20 +3,22 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 170,
-    "versionName": "0.2.165",
-    "publishedAt": "2026-12-04T12:21:55Z",
+    "versionCode": 171,
+    "versionName": "0.2.166",
+    "publishedAt": "2026-12-04T12:36:49Z",
     "notes": [
-      "- «Семейная хроника» Аксакова скачивается целиком в EPUB из Викитеки.",
-      "- В одной карточке «Аленького цветочка» доступны запись Александра Коврижных, две версии «Предания» и два текстовых EPUB.",
-      "- Семь MP3 из сборника «Сказки русских писателей» скачиваются как отдельная сказка. Имя чтеца «Рексквера» отображается в поиске."
+      "## PluriBooks 0.2.166",
+      "- «Воспоминания» Сергея Аксакова можно скачать из Викитеки в EPUB. В библиотеке это отдельная книга.",
+      "- Если фильтр скрыл совпадения, поиск можно расширить на всю библиотеку одним нажатием.",
+      "- Таймер сна показывает оставшееся время и продлевается на 10 минут. Когда время истекает, аудиокнига ставится на паузу с возможностью продолжить.",
+      "- Аудиозакладка запоминает главу и позицию в момент открытия формы."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.165",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.166",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.165/PluriBooks-0.2.165-debug.apk",
-      "sha256": "3bbd7677c89a324036fd1354137b8ba0b9e8c53020a40036f812da9aca8b3e85",
-      "sizeBytes": 26429591
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.166/PluriBooks-0.2.166-debug.apk",
+      "sha256": "badbba04dff24632f9a3d0bee0248026329b828a47d97fb0d216928750dea574",
+      "sizeBytes": 26431023
     }
   }
 }
