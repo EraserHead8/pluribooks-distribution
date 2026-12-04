@@ -3,20 +3,20 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 173,
-    "versionName": "0.2.168",
-    "publishedAt": "2026-12-04T13:17:19Z",
+    "versionCode": 174,
+    "versionName": "0.2.169",
+    "publishedAt": "2026-12-04T13:42:53Z",
     "notes": [
-      "## PluriBooks 0.2.168",
-      "- Значок закладки в аудиоплеере сохраняет главу и позицию одним нажатием. Заметку можно добавить или изменить в списке закладок. Повторное нажатие в ту же секунду главы не создаёт дубликат.",
-      "- «Дым» Тургенева доступен отдельной книгой. В одной карточке есть EPUB Викитеки с 28 главами и начитка Владимира Самойлова из «Предания»."
+      "## PluriBooks 0.2.169",
+      "- В меню читалки появилась кнопка возврата к месту чтения. Она доступна после оглавления или поиска в EPUB, поиска и перехода к странице в FB2, а также перехода к странице в PDF. При просмотре нескольких совпадений в одном поиске сохраняется исходное место.",
+      "- «Первая любовь Тургенев» находит EPUB Aibookfree и полную начитку Евгения Терновского из «Предания». В аудиозаписи 24 MP3, включая главы I–XXII."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.168",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.169",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.168/PluriBooks-0.2.168-debug.apk",
-      "sha256": "d27beab65e0f70fddb56500fe4b0d2780287f8357c3f5edcdf2640224a62cb65",
-      "sizeBytes": 26878187
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.169/PluriBooks-0.2.169-debug.apk",
+      "sha256": "aeda11d16919ff530d1a7935bd1e07a6e4c7c0750745d2c4c6f3b4ade2043f7f",
+      "sizeBytes": 26817023
     }
   }
 }
