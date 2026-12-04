@@ -3,21 +3,20 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 178,
-    "versionName": "0.2.173",
-    "publishedAt": "2026-12-04T19:20:19Z",
+    "versionCode": 179,
+    "versionName": "0.2.174",
+    "publishedAt": "2026-12-04T19:47:49Z",
     "notes": [
-      "## PluriBooks 0.2.173",
-      "- EPUB и FB2 одной книги можно связать после импорта и из библиотеки. В окне подтверждения видны форматы и сведения о переводах, если они есть.",
-      "- Ещё один формат можно добавить в существующую карточку с сохранением состава, обложки и раздельных позиций. Отмена добавления возвращает только новый формат в отдельную карточку.",
-      "- В «Отцах и детях» Тургенева запись Владимира Самойлова из «Предания» отмечена как полная начитка. EPUB доступен в той же карточке."
+      "## PluriBooks 0.2.174",
+      "- В меню «Управление» объединённой книги появилась команда «Добавить издание вручную». Выберите уже импортированную книгу из списка или найдите её по названию и автору. Можно добавить издание, у которого отличаются название, автор или формат.",
+      "- Перед подтверждением показываются текущие издания и выбранный вариант. «Отменить добавление» возвращает только этот вариант в отдельную карточку. Позиции, заметки и файлы сохраняются у каждого издания."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.173",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.174",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.173/PluriBooks-0.2.173-debug.apk",
-      "sha256": "def43a8b9955222cc4f5f7ccfff4e551e6a6f42e0bd2bd0868f65339f37194b8",
-      "sizeBytes": 26506101
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.174/PluriBooks-0.2.174-debug.apk",
+      "sha256": "6d7da7640e3f0b214186393267b3f312b4e1e3cf79961717fb64d21a611bdf06",
+      "sizeBytes": 26982633
     }
   }
 }
