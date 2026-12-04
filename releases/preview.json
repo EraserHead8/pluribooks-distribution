@@ -3,22 +3,20 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 169,
-    "versionName": "0.2.164",
-    "publishedAt": "2026-12-04T12:04:29Z",
+    "versionCode": 170,
+    "versionName": "0.2.165",
+    "publishedAt": "2026-12-04T12:21:55Z",
     "notes": [
-      "В карточке «Детских годов Багрова-внука» теперь доступны EPUB «Азбуки веры» и аудио Юрия Григорьева из «Радио ВЕРА».",
-      "- Из поиска можно скачать EPUB и прочитать «Зимнюю дорогу в Багрово».",
-      "- Поиск находит EPUB по названию с дефисом или без него, а также с фамилией автора.",
-      "- Аудиозапись из 29 файлов сохраняет пометку о пропуске главы.",
-      "- В книге с одним крупным XHTML работают поиск по тексту и подготовка к озвучиванию системным голосом."
+      "- «Семейная хроника» Аксакова скачивается целиком в EPUB из Викитеки.",
+      "- В одной карточке «Аленького цветочка» доступны запись Александра Коврижных, две версии «Предания» и два текстовых EPUB.",
+      "- Семь MP3 из сборника «Сказки русских писателей» скачиваются как отдельная сказка. Имя чтеца «Рексквера» отображается в поиске."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.164",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.165",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.164/PluriBooks-0.2.164-debug.apk",
-      "sha256": "b9c5678c3da78bb0b4964bddd267067adde815d1da327608d2270080a0dd3c48",
-      "sizeBytes": 26766913
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.165/PluriBooks-0.2.165-debug.apk",
+      "sha256": "3bbd7677c89a324036fd1354137b8ba0b9e8c53020a40036f812da9aca8b3e85",
+      "sizeBytes": 26429591
     }
   }
 }
