@@ -3,22 +3,20 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 171,
-    "versionName": "0.2.166",
-    "publishedAt": "2026-12-04T12:36:49Z",
+    "versionCode": 172,
+    "versionName": "0.2.167",
+    "publishedAt": "2026-12-04T12:59:25Z",
     "notes": [
-      "## PluriBooks 0.2.166",
-      "- «Воспоминания» Сергея Аксакова можно скачать из Викитеки в EPUB. В библиотеке это отдельная книга.",
-      "- Если фильтр скрыл совпадения, поиск можно расширить на всю библиотеку одним нажатием.",
-      "- Таймер сна показывает оставшееся время и продлевается на 10 минут. Когда время истекает, аудиокнига ставится на паузу с возможностью продолжить.",
-      "- Аудиозакладка запоминает главу и позицию в момент открытия формы."
+      "## PluriBooks 0.2.167",
+      "- Случайный переход по главам или большая перемотка по шкале отменяются одним нажатием. Кнопка появляется в плеере и мини-плеере на 30 секунд.",
+      "- При запросе «Дворянское гнездо Тургенев» доступна полная русская начитка tovarisch из LibriVox. Можно скачать все 25 MP3. EPUB «Предания» доступен в той же карточке."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.166",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.167",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.166/PluriBooks-0.2.166-debug.apk",
-      "sha256": "badbba04dff24632f9a3d0bee0248026329b828a47d97fb0d216928750dea574",
-      "sizeBytes": 26431023
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.167/PluriBooks-0.2.167-debug.apk",
+      "sha256": "82f189b2a66b3d1e1e934a46268419930e6c82983e4257b238da71af5c419f58",
+      "sizeBytes": 26697544
     }
   }
 }
