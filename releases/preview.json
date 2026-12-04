@@ -3,21 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 165,
-    "versionName": "0.2.160",
-    "publishedAt": "2026-12-04T09:05:06Z",
+    "versionCode": 166,
+    "versionName": "0.2.161",
+    "publishedAt": "2026-12-04T09:33:12Z",
     "notes": [
-      "Добавили семь русских записей для скачивания внутри приложения.",
-      "- «Антоновские яблоки» — четыре главы в исполнении Павла Капитонова.",
-      "- «Инженеры-бессребреники» — начитки Александра Карлова и Станислава Ландграфа.",
-      "- «Рождественская песнь в прозе» — пять строф из «Радио ВЕРА» и записи Виктора Гвоздицкого, Александра Филиппенко и Василия Бочкарева из «Предания»."
+      "Расширили аудиопоиск и скачивание из открытых каталогов.",
+      "- «Час воли Божией» — 10 глав в исполнении Ларисы Брохман и отдельная запись Геннадия Богачёва.",
+      "- «Монастырка» Антония Погорельского — 22 главы в исполнении Татьяны Бондаренко.",
+      "- «Грозная дружина» — 38 файлов «Радио ВЕРА» и 85 фрагментов «Предания» в одной карточке."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.160",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.161",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.160/PluriBooks-0.2.160-debug.apk",
-      "sha256": "c1d3ec46ee98ee554aae0aa9425cf4b2b71a846336ac687a660c6c92bced5857",
-      "sizeBytes": 26658199
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.161/PluriBooks-0.2.161-debug.apk",
+      "sha256": "e04cec760fc0a1848faf33cd835b9932cdf6d95cd26746c62bafc36afa6e33a0",
+      "sizeBytes": 26660350
     }
   }
 }
