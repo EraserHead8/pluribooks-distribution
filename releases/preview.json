@@ -3,21 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 166,
-    "versionName": "0.2.161",
-    "publishedAt": "2026-12-04T09:33:12Z",
+    "versionCode": 167,
+    "versionName": "0.2.162",
+    "publishedAt": "2026-12-04T09:47:07Z",
     "notes": [
-      "Расширили аудиопоиск и скачивание из открытых каталогов.",
-      "- «Час воли Божией» — 10 глав в исполнении Ларисы Брохман и отдельная запись Геннадия Богачёва.",
-      "- «Монастырка» Антония Погорельского — 22 главы в исполнении Татьяны Бондаренко.",
-      "- «Грозная дружина» — 38 файлов «Радио ВЕРА» и 85 фрагментов «Предания» в одной карточке."
+      "Добавлены три русские записи «Радио ВЕРА» с загрузкой из поиска.",
+      "- «Архистратиг» Владимира Даля — 23 рассказа в 24 MP3.",
+      "- «Зорькина песня» Виктора Астафьева — один MP3, читает Лариса Брохман.",
+      "- «Уроки французского» Валентина Распутина — четыре части."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.161",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.162",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.161/PluriBooks-0.2.161-debug.apk",
-      "sha256": "e04cec760fc0a1848faf33cd835b9932cdf6d95cd26746c62bafc36afa6e33a0",
-      "sizeBytes": 26660350
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.162/PluriBooks-0.2.162-debug.apk",
+      "sha256": "8bb693a91c1ac7bed461979b96fc7ea6b7980bcaecb13c25c4c0fc7b8d21f67f",
+      "sizeBytes": 26413211
     }
   }
 }
