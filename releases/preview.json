@@ -3,21 +3,19 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 163,
-    "versionName": "0.2.158",
-    "publishedAt": "2026-12-03T13:24:11Z",
+    "versionCode": 164,
+    "versionName": "0.2.159",
+    "publishedAt": "2026-12-04T08:34:19Z",
     "notes": [
-      "Добавили русские аудиокниги для скачивания внутри приложения.",
-      "- «Слепой музыкант» — семь глав и эпилог от «Радио ВЕРА».",
-      "- «Детство» Льва Толстого — две полные записи LibriVox с 28 главами каждая.",
-      "- «Записки охотника» — 25 рассказов в озвучке tovarisch и 20 избранных рассказов в исполнении Александра Бордукова в одной карточке."
+      "«Анна Каренина» в исполнении Евгения Терновского находится по названию и вариантам запроса с именем Толстого. Полная русская запись «Предания» скачивается по 301 файлу.",
+      "В поиске появилось окно «Озвучки на сайтах». Оно показывает чтецов и длительность для Aknigi24 и «Книги в ухе», открывает выбранную запись и позволяет сразу импортировать готовый файл из «Загрузок». Для «Анны Карениной» также доступна озвучка Александра Клюквина в «Свете»."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.158",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.159",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.158/PluriBooks-0.2.158-debug.apk",
-      "sha256": "29e3b762d543532826910825f3f5a5b7e187756982e88c88514e893901025280",
-      "sizeBytes": 26395063
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.159/PluriBooks-0.2.159-debug.apk",
+      "sha256": "a1d4487875aa94a11c49be08710c857f6bfc428bdce4f7dad54fdc5a9ce645ac",
+      "sizeBytes": 26413211
     }
   }
 }
