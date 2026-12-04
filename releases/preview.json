@@ -3,19 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 164,
-    "versionName": "0.2.159",
-    "publishedAt": "2026-12-04T08:34:19Z",
+    "versionCode": 165,
+    "versionName": "0.2.160",
+    "publishedAt": "2026-12-04T09:05:06Z",
     "notes": [
-      "«Анна Каренина» в исполнении Евгения Терновского находится по названию и вариантам запроса с именем Толстого. Полная русская запись «Предания» скачивается по 301 файлу.",
-      "В поиске появилось окно «Озвучки на сайтах». Оно показывает чтецов и длительность для Aknigi24 и «Книги в ухе», открывает выбранную запись и позволяет сразу импортировать готовый файл из «Загрузок». Для «Анны Карениной» также доступна озвучка Александра Клюквина в «Свете»."
+      "Добавили семь русских записей для скачивания внутри приложения.",
+      "- «Антоновские яблоки» — четыре главы в исполнении Павла Капитонова.",
+      "- «Инженеры-бессребреники» — начитки Александра Карлова и Станислава Ландграфа.",
+      "- «Рождественская песнь в прозе» — пять строф из «Радио ВЕРА» и записи Виктора Гвоздицкого, Александра Филиппенко и Василия Бочкарева из «Предания»."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.159",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.160",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.159/PluriBooks-0.2.159-debug.apk",
-      "sha256": "a1d4487875aa94a11c49be08710c857f6bfc428bdce4f7dad54fdc5a9ce645ac",
-      "sizeBytes": 26413211
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.160/PluriBooks-0.2.160-debug.apk",
+      "sha256": "c1d3ec46ee98ee554aae0aa9425cf4b2b71a846336ac687a660c6c92bced5857",
+      "sizeBytes": 26658199
     }
   }
 }
