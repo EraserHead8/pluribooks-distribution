@@ -3,20 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 174,
-    "versionName": "0.2.169",
-    "publishedAt": "2026-12-04T13:42:53Z",
+    "versionCode": 175,
+    "versionName": "0.2.170",
+    "publishedAt": "2026-12-04T18:24:19Z",
     "notes": [
-      "## PluriBooks 0.2.169",
-      "- В меню читалки появилась кнопка возврата к месту чтения. Она доступна после оглавления или поиска в EPUB, поиска и перехода к странице в FB2, а также перехода к странице в PDF. При просмотре нескольких совпадений в одном поиске сохраняется исходное место.",
-      "- «Первая любовь Тургенев» находит EPUB Aibookfree и полную начитку Евгения Терновского из «Предания». В аудиозаписи 24 MP3, включая главы I–XXII."
+      "## PluriBooks 0.2.170",
+      "- «Связать издания» доступно прямо в карточке библиотеки, когда найдено совпадение текста и аудио. В сетке это значок цепочки. При одном совпадении сразу открывается проверка двух изданий, при нескольких можно выбрать пару для проверки. Подтверждение сохраняет отдельные файлы, прогресс и заметки.",
+      "- Для русских EPUB из Викитеки подбор учитывает служебную подпись «автор» перед именем. Например, текст «Дыма» теперь можно связать с озвучкой Владимира Самойлова.",
+      "- Восстановлен поиск EPUB Project Gutenberg по карточкам каталога. Английский перевод «Анны Карениной» показывается среди вариантов романа Льва Толстого."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.169",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.170",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.169/PluriBooks-0.2.169-debug.apk",
-      "sha256": "aeda11d16919ff530d1a7935bd1e07a6e4c7c0750745d2c4c6f3b4ade2043f7f",
-      "sizeBytes": 26817023
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.170/PluriBooks-0.2.170-debug.apk",
+      "sha256": "1c43564d2226bba178cf1c063c316a0e2a0fb26e3ae99bcd3a5586d262d03979",
+      "sizeBytes": 26747938
     }
   }
 }
