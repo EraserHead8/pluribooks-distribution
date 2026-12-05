@@ -3,19 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 189,
-    "versionName": "0.2.184",
-    "publishedAt": "2026-12-05T14:40:03Z",
+    "versionCode": 190,
+    "versionName": "0.2.185",
+    "publishedAt": "2026-12-05T15:06:37Z",
     "notes": [
-      "- Поиск находит русские аудиоиздания «Смерти Ивана Ильича» с «Предания» по названию и по запросу с именем Толстого.",
-      "- Варианты доступны для загрузки по отдельности. Полный комплект начитки Маргариты Ивановой состоит из восьми MP3. Также есть записи Бориса Плотникова, Михаила Козакова и отдельно обозначенный радиоспектакль."
+      "- Модель перевода можно скачать по Wi‑Fi или через мобильный интернет. После загрузки перевод работает без сети.",
+      "- При включённом изучении языка касание слова в EPUB по умолчанию открывает перевод. Из карточки слова можно перевести всё предложение. Для произвольной фразы удержи слово, расширь выделение и нажми «Перевести».",
+      "- «Произнести», «Учить» и «Знаю» лучше различимы в тёмной теме. В настройках есть сворачиваемая справка, быстрый вход в повторение и фильтры словаря со счётчиками.",
+      "- «Хаджи-Мурат» в начитке Николая Губенко доступен в поиске для загрузки двумя MP3."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.184",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.185",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.184/PluriBooks-0.2.184-debug.apk",
-      "sha256": "f7264df9b412c044646358ee147d226983fbd819c627cfbc65eb5dcdeef74d9c",
-      "sizeBytes": 90134822
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.185/PluriBooks-0.2.185-debug.apk",
+      "sha256": "a15800a9727365ff03baa670ecc08bbef2b49c83955c3f0d6c7f13b3ac8482eb",
+      "sizeBytes": 92607937
     }
   }
 }
