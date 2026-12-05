@@ -3,20 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 179,
-    "versionName": "0.2.174",
-    "publishedAt": "2026-12-04T19:47:49Z",
+    "versionCode": 180,
+    "versionName": "0.2.175",
+    "publishedAt": "2026-12-05T05:45:33Z",
     "notes": [
-      "## PluriBooks 0.2.174",
-      "- В меню «Управление» объединённой книги появилась команда «Добавить издание вручную». Выберите уже импортированную книгу из списка или найдите её по названию и автору. Можно добавить издание, у которого отличаются название, автор или формат.",
-      "- Перед подтверждением показываются текущие издания и выбранный вариант. «Отменить добавление» возвращает только этот вариант в отдельную карточку. Позиции, заметки и файлы сохраняются у каждого издания."
+      "### Изучение языков",
+      "В настройках появился режим «Английский → русский» для английского EPUB. Удерживайте слово или выделите короткую фразу и выберите «Перевести с Google». После загрузки модели по Wi-Fi перевод работает на устройстве. «Учить» и «Знаю» сохраняют слова и фразы в словарь.",
+      "На экране «Сейчас» появится закрываемая подсказка. Между показами проходит не менее 72 часов, всего возможно пять показов.",
+      "[О машинном переводе Google](https://cloud.google.com/translate)"
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.174",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.175",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.174/PluriBooks-0.2.174-debug.apk",
-      "sha256": "6d7da7640e3f0b214186393267b3f312b4e1e3cf79961717fb64d21a611bdf06",
-      "sizeBytes": 26982633
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.175/PluriBooks-0.2.175-debug.apk",
+      "sha256": "cd3827382b99f3b74d7d6cc9910ea0ff5b63f1d1d0552e7a1e3ab2a608b845bf",
+      "sizeBytes": 90020687
     }
   }
 }
