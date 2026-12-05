@@ -3,19 +3,20 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 186,
-    "versionName": "0.2.181",
-    "publishedAt": "2026-12-05T11:56:57Z",
+    "versionCode": 187,
+    "versionName": "0.2.182",
+    "publishedAt": "2026-12-05T12:14:02Z",
     "notes": [
-      "- При переводе слова или короткой фразы из EPUB, FB2 и FB2.ZIP словарь может сохранить предложение, в котором встретилось выделение. Пример виден в карточке перевода и под словом в словаре.",
-      "- В EPUB пример можно получить и при переводе по касанию. Прежние записи остаются в словаре. Повторное сохранение слова без примера сохраняет найденное ранее предложение."
+      "- В словаре появился режим «Повторить». Он собирает слова «Учить» для выбранного языка и показывает их по одному.",
+      "- Сначала видны слово и пример из книги, если он сохранён. Перевод открывается по кнопке. «Знаю» сохраняет новый статус слова, а «Ещё учу» оставляет его для следующих повторений.",
+      "- Повторение работает без интернета и включает старые записи без примеров."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.181",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.182",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.181/PluriBooks-0.2.181-debug.apk",
-      "sha256": "2b5a3d442aef765f8ba32cf009086013185509fd2122ff0973c23703891983bb",
-      "sizeBytes": 90096566
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.182/PluriBooks-0.2.182-debug.apk",
+      "sha256": "6e970c428b1a34de9edc59a02f023d22e7de8d67190af540d3dab8917af89ec0",
+      "sizeBytes": 90115750
     }
   }
 }
