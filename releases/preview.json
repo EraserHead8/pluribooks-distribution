@@ -3,19 +3,19 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 185,
-    "versionName": "0.2.180",
-    "publishedAt": "2026-12-05T11:37:40Z",
+    "versionCode": 186,
+    "versionName": "0.2.181",
+    "publishedAt": "2026-12-05T11:56:57Z",
     "notes": [
-      "- Перевод выделенного слова или короткой фразы на русский теперь доступен в FB2 и FB2.ZIP с любым из шести языков изучения. В книге удерживай текст и выбери «Перевести с Google».",
-      "- Действие доступно при постраничном чтении и прокрутке. После загрузки языковых моделей перевод работает офлайн, а сохранённые слова попадают в словарь изучаемого языка."
+      "- При переводе слова или короткой фразы из EPUB, FB2 и FB2.ZIP словарь может сохранить предложение, в котором встретилось выделение. Пример виден в карточке перевода и под словом в словаре.",
+      "- В EPUB пример можно получить и при переводе по касанию. Прежние записи остаются в словаре. Повторное сохранение слова без примера сохраняет найденное ранее предложение."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.180",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.181",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.180/PluriBooks-0.2.180-debug.apk",
-      "sha256": "de5227e694790323295ab2f863d8175eae656e418a16f5939caeb059f6a5faa7",
-      "sizeBytes": 90096110
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.181/PluriBooks-0.2.181-debug.apk",
+      "sha256": "2b5a3d442aef765f8ba32cf009086013185509fd2122ff0973c23703891983bb",
+      "sizeBytes": 90096566
     }
   }
 }
