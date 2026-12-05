@@ -3,18 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 192,
-    "versionName": "0.2.187",
-    "publishedAt": "2026-12-05T15:47:06Z",
+    "versionCode": 193,
+    "versionName": "0.2.188",
+    "publishedAt": "2026-12-05T16:23:05Z",
     "notes": [
-      "- «Произнести» в карточке перевода при сбое автоматически пробует другой установленный автономный голос того же языка. Выбранный в настройках голос сохраняется.",
-      "- «Попрыгунья» Чехова доступна отдельно от сборника с пятью начитками. «Страх» доступен отдельно с тремя начитками. Все восемь записей скачиваются прямо из поиска."
+      "- «Скрипка Ротшильда» Чехова доступна в отдельной карточке поиска. Есть начитки Сергея Маковецкого и Игоря Дмитриева, а также две записи Владимира Хенкина, сделанные в 1947 и 1951 годах.",
+      "- «Студент» Чехова доступен в отдельной карточке с шестью начитками. Все десять записей двух рассказов можно скачать прямо из поиска."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.187",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.188",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.187/PluriBooks-0.2.187-debug.apk",
-      "sha256": "4da03b2191c731f98bfecef050e22783763882143f1ed171ff645f56e81e374b",
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.188/PluriBooks-0.2.188-debug.apk",
+      "sha256": "806e8b0b3f7d81cfe78dd219fbbd3293ff887724df88d3286578d0ed7fd5be17",
       "sizeBytes": 90199938
     }
   }
