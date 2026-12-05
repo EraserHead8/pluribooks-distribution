@@ -3,20 +3,20 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 182,
-    "versionName": "0.2.177",
-    "publishedAt": "2026-12-05T10:27:24Z",
+    "versionCode": 183,
+    "versionName": "0.2.178",
+    "publishedAt": "2026-12-05T10:35:59Z",
     "notes": [
       "### Перевод по касанию в EPUB",
       "- В «Настройки → Изучение языков» появился отдельный переключатель «Перевод по касанию». Он выключен по умолчанию.",
       "- Когда режим включён, касание слова открывает карточку перевода. Касание пустого места показывает или скрывает меню чтения.",
       "- Ссылки, перелистывание и выделение длинным нажатием доступны в том же режиме. После загрузки модели перевод работает без сети."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.177",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.178",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.177/PluriBooks-0.2.177-debug.apk",
-      "sha256": "a61d14f6599e7febb7a978efd7a57b47af63b0c800c287a11ae45f2cc79e1992",
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.178/PluriBooks-0.2.178-debug.apk",
+      "sha256": "8e54c0a630561c268fceee0b3f33f62f8ce8c5b929bcf9a9170a5cb0b5b229fc",
       "sizeBytes": 90059826
     }
   }
