@@ -3,21 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 180,
-    "versionName": "0.2.175",
-    "publishedAt": "2026-12-05T05:45:33Z",
+    "versionCode": 181,
+    "versionName": "0.2.176",
+    "publishedAt": "2026-12-05T06:11:52Z",
     "notes": [
-      "### Изучение языков",
-      "В настройках появился режим «Английский → русский» для английского EPUB. Удерживайте слово или выделите короткую фразу и выберите «Перевести с Google». После загрузки модели по Wi-Fi перевод работает на устройстве. «Учить» и «Знаю» сохраняют слова и фразы в словарь.",
-      "На экране «Сейчас» появится закрываемая подсказка. Между показами проходит не менее 72 часов, всего возможно пять показов.",
-      "[О машинном переводе Google](https://cloud.google.com/translate)"
+      "### Произношение и словарь",
+      "- Кнопка «Произнести» в карточке перевода и у каждого слова в словаре использует установленный английский голос Android. С таким голосом произношение работает без интернета.",
+      "- Если голос недоступен, приложение предлагает открыть настройки синтеза речи.",
+      "- Запись словаря можно удалить через корзину. Перед удалением видно, какое слово и перевод будут удалены."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.175",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.176",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.175/PluriBooks-0.2.175-debug.apk",
-      "sha256": "cd3827382b99f3b74d7d6cc9910ea0ff5b63f1d1d0552e7a1e3ab2a608b845bf",
-      "sizeBytes": 90020687
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.176/PluriBooks-0.2.176-debug.apk",
+      "sha256": "c66180662617f51ed843ba7f250d6d10d5728d696119fe30f73951275344e286",
+      "sizeBytes": 90042338
     }
   }
 }
