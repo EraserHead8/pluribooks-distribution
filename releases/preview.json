@@ -3,20 +3,19 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 191,
-    "versionName": "0.2.186",
-    "publishedAt": "2026-12-05T15:22:29Z",
+    "versionCode": 192,
+    "versionName": "0.2.187",
+    "publishedAt": "2026-12-05T15:47:06Z",
     "notes": [
-      "- В настройках «Изучение языков → Голос произношения» можно выбрать системный голос и послушать образец. Выбор сохраняется отдельно для каждого языка и используется в карточке перевода и словаре.",
-      "- Для произношения подходят установленные голоса, работающие без интернета. При недоступности сохранённого голоса приложение подбирает другой голос того же языка.",
-      "- «Палата № 6» Антона Чехова доступна для скачивания в начитках Игоря Дмитриева (четыре части) и Олега Исаева (один MP3)."
+      "- «Произнести» в карточке перевода при сбое автоматически пробует другой установленный автономный голос того же языка. Выбранный в настройках голос сохраняется.",
+      "- «Попрыгунья» Чехова доступна отдельно от сборника с пятью начитками. «Страх» доступен отдельно с тремя начитками. Все восемь записей скачиваются прямо из поиска."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.186",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.187",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.186/PluriBooks-0.2.186-debug.apk",
-      "sha256": "999939c24896f4a8f7315340a4c5b5cc24157e31885c19dc7d6e7e6a47fc9417",
-      "sizeBytes": 90771791
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.187/PluriBooks-0.2.187-debug.apk",
+      "sha256": "4da03b2191c731f98bfecef050e22783763882143f1ed171ff645f56e81e374b",
+      "sizeBytes": 90199938
     }
   }
 }
