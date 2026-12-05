@@ -3,21 +3,21 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 181,
-    "versionName": "0.2.176",
-    "publishedAt": "2026-12-05T06:11:52Z",
+    "versionCode": 182,
+    "versionName": "0.2.177",
+    "publishedAt": "2026-12-05T10:27:24Z",
     "notes": [
-      "### Произношение и словарь",
-      "- Кнопка «Произнести» в карточке перевода и у каждого слова в словаре использует установленный английский голос Android. С таким голосом произношение работает без интернета.",
-      "- Если голос недоступен, приложение предлагает открыть настройки синтеза речи.",
-      "- Запись словаря можно удалить через корзину. Перед удалением видно, какое слово и перевод будут удалены."
+      "### Перевод по касанию в EPUB",
+      "- В «Настройки → Изучение языков» появился отдельный переключатель «Перевод по касанию». Он выключен по умолчанию.",
+      "- Когда режим включён, касание слова открывает карточку перевода. Касание пустого места показывает или скрывает меню чтения.",
+      "- Ссылки, перелистывание и выделение длинным нажатием доступны в том же режиме. После загрузки модели перевод работает без сети."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.176",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.177",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.176/PluriBooks-0.2.176-debug.apk",
-      "sha256": "c66180662617f51ed843ba7f250d6d10d5728d696119fe30f73951275344e286",
-      "sizeBytes": 90042338
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.177/PluriBooks-0.2.177-debug.apk",
+      "sha256": "a61d14f6599e7febb7a978efd7a57b47af63b0c800c287a11ae45f2cc79e1992",
+      "sizeBytes": 90059826
     }
   }
 }
