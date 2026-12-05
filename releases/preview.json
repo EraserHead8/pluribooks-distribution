@@ -3,19 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 194,
-    "versionName": "0.2.189",
-    "publishedAt": "2026-12-05T19:07:21Z",
+    "versionCode": 195,
+    "versionName": "0.2.190",
+    "publishedAt": "2026-12-05T19:28:38Z",
     "notes": [
-      "- В EPUB с переводом по касанию одно касание открывает перевод слова и сворачивает меню чтения.",
-      "- Два быстрых касания в центре страницы показывают или скрывают меню, даже если под пальцем текст.",
-      "- В открытом меню есть кнопка «Скрыть меню чтения». Справка объясняет оба жеста."
+      "• Кнопка «Позже» скрывает предложение обновиться на неделю только для выбранной версии. Следующий выпуск снова показывается вверху приложения.",
+      "• Если не удалось проверить обновления, в настройках отображается сообщение о сбое проверки."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.189",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.190",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.189/PluriBooks-0.2.189-debug.apk",
-      "sha256": "9e0a9b9ef85eae7d4dccad1a38dbb7d2ab8fe2bc5b5bc7874b72ab60aeffd8c1",
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.190/PluriBooks-0.2.190-debug.apk",
+      "sha256": "bc8a91016374c9155fe89bba58187a0c171e830fdb70dbe5e7427d004745bec7",
       "sizeBytes": 90200658
     }
   }
