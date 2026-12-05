@@ -3,20 +3,19 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 184,
-    "versionName": "0.2.179",
-    "publishedAt": "2026-12-05T11:07:35Z",
+    "versionCode": 185,
+    "versionName": "0.2.180",
+    "publishedAt": "2026-12-05T11:37:40Z",
     "notes": [
-      "- В настройках «Изучение языков» можно выбрать английский, итальянский, испанский, французский, корейский или немецкий. Перевод в EPUB идёт на русский. После загрузки языковых моделей по Wi-Fi перевод работает без интернета.",
-      "- Словарь отдельный для каждого языка. Слова из прежних версий остаются в английском словаре.",
-      "- В разделе «Книги для изучения» есть 12 EPUB из Project Gutenberg и Викитеки. Их можно скачать прямо в библиотеку. В общем поиске появились фильтры по пяти новым языкам."
+      "- Перевод выделенного слова или короткой фразы на русский теперь доступен в FB2 и FB2.ZIP с любым из шести языков изучения. В книге удерживай текст и выбери «Перевести с Google».",
+      "- Действие доступно при постраничном чтении и прокрутке. После загрузки языковых моделей перевод работает офлайн, а сохранённые слова попадают в словарь изучаемого языка."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.179",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.180",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.179/PluriBooks-0.2.179-debug.apk",
-      "sha256": "0e2998737e2e4f2af4127d28a8d8e6ad0251e095f5ed5a3b1dd3eef25779905e",
-      "sizeBytes": 90079690
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.180/PluriBooks-0.2.180-debug.apk",
+      "sha256": "de5227e694790323295ab2f863d8175eae656e418a16f5939caeb059f6a5faa7",
+      "sizeBytes": 90096110
     }
   }
 }
