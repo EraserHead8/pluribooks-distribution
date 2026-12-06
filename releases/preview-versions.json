@@ -3,6 +3,15 @@
   "channel": "preview",
   "versions": [
     {
+      "versionCode": 196,
+      "versionName": "0.2.191",
+      "publishedAt": "2026-12-06T08:28:46Z",
+      "notes": [
+        "• Исправлены касания в многостраничном EPUB. После перелистывания или прокрутки касание слова снова открывает перевод, а двойное касание в центре показывает или скрывает меню."
+      ],
+      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.191"
+    },
+    {
       "versionCode": 195,
       "versionName": "0.2.190",
       "publishedAt": "2026-12-05T19:28:38Z",
@@ -96,16 +105,6 @@
         "- Повторение работает без интернета и включает старые записи без примеров."
       ],
       "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.182"
-    },
-    {
-      "versionCode": 186,
-      "versionName": "0.2.181",
-      "publishedAt": "2026-12-05T11:56:57Z",
-      "notes": [
-        "- При переводе слова или короткой фразы из EPUB, FB2 и FB2.ZIP словарь может сохранить предложение, в котором встретилось выделение. Пример виден в карточке перевода и под словом в словаре.",
-        "- В EPUB пример можно получить и при переводе по касанию. Прежние записи остаются в словаре. Повторное сохранение слова без примера сохраняет найденное ранее предложение."
-      ],
-      "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.181"
     }
   ]
 }

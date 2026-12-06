@@ -3,19 +3,18 @@
   "channel": "preview",
   "applicationId": "app.polka",
   "release": {
-    "versionCode": 195,
-    "versionName": "0.2.190",
-    "publishedAt": "2026-12-05T19:28:38Z",
+    "versionCode": 196,
+    "versionName": "0.2.191",
+    "publishedAt": "2026-12-06T08:28:46Z",
     "notes": [
-      "• Кнопка «Позже» скрывает предложение обновиться на неделю только для выбранной версии. Следующий выпуск снова показывается вверху приложения.",
-      "• Если не удалось проверить обновления, в настройках отображается сообщение о сбое проверки."
+      "• Исправлены касания в многостраничном EPUB. После перелистывания или прокрутки касание слова снова открывает перевод, а двойное касание в центре показывает или скрывает меню."
     ],
-    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.190",
+    "releaseUrl": "https://github.com/EraserHead8/pluribooks-distribution/releases/tag/v0.2.191",
     "minSdk": 26,
     "apk": {
-      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.190/PluriBooks-0.2.190-debug.apk",
-      "sha256": "bc8a91016374c9155fe89bba58187a0c171e830fdb70dbe5e7427d004745bec7",
-      "sizeBytes": 90200658
+      "url": "https://github.com/EraserHead8/pluribooks-distribution/releases/download/v0.2.191/PluriBooks-0.2.191-debug.apk",
+      "sha256": "9d9cdaeb06acb26b86a3cd991d4a5127a8ba9f8716d6b083dee370e7ea37218e",
+      "sizeBytes": 90200654
     }
   }
 }
